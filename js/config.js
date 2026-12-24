@@ -4,7 +4,7 @@
    fotos, canción e invitados con pase personalizado.
    ============================================================ */
 const CONFIG = {
-  novia: "Isabel", novio: "Gerardo", iniciales: "I&G",
+  novia: "Sofía", novio: "Daniel", iniciales: "S&D",
   fecha: "2027-04-17T16:00:00-06:00",   // 4:00 p. m., hora de Honduras
   fechaCorta: "17 · 04 · 2027",
   bienvenida: { es: "Después de tantos momentos juntos, llegó el día de decir que sí. Nos haría muy felices que nos acompañes a celebrarlo.", en: "After so many moments together, the day to say yes has come. It would make us so happy to celebrate it with you." },
@@ -12,16 +12,16 @@ const CONFIG = {
   frase: { es: "“Y sobre todas estas cosas, vístanse de amor, que es el vínculo perfecto.” — Colosenses 3:14",
            en: "“And over all these virtues put on love, which binds them all together in perfect unity.” — Colossians 3:14" },
   nombramientos: [
-    { rol: { es: "Padres de la novia", en: "Parents of the bride" }, nombres: ["Giovanni González", "Ingrid Morales"] },
-    { rol: { es: "Madre del novio", en: "Mother of the groom" }, nombres: ["Esthela Barrera"] }
+    { rol: { es: "Padres de la novia", en: "Parents of the bride" }, nombres: ["Ricardo Andrade", "Mariela Fuentes"] },
+    { rol: { es: "Padres del novio", en: "Parents of the groom" }, nombres: ["Fernando Rivera", "Carolina Paz"] }
   ],
   lugares: [
-    { tipo: { es: "Ceremonia religiosa", en: "Ceremony" }, icono: "ring", nombre: "Iglesia Fundación Mhotivo", dir: "Sector Calpules, cerca de la UPNFM, San Pedro Sula", hora: "4:00 p. m.", mapa: "https://www.google.com/maps/search/?api=1&query=Fundaci%C3%B3n+Mhotivo+Calpules+San+Pedro+Sula" },
-    { tipo: { es: "Recepción", en: "Reception" }, icono: "glass", nombre: "Club Hondureño Árabe · Salón Jordán", dir: "Bulevar Los Próceres, Col. Moderna, San Pedro Sula", hora: "6:00 p. m.", mapa: "https://www.google.com/maps/search/?api=1&query=Club+Hondure%C3%B1o+%C3%81rabe+Bulevar+Los+Pr%C3%B3ceres+San+Pedro+Sula" }
+    { tipo: { es: "Ceremonia religiosa", en: "Ceremony" }, icono: "ring", nombre: "Catedral San Pedro Apóstol", dir: "1 Calle, Barrio El Centro, frente al Parque Central, San Pedro Sula", hora: "4:00 p. m.", mapa: "https://www.google.com/maps/search/?api=1&query=Catedral+San+Pedro+Ap%C3%B3stol+San+Pedro+Sula" },
+    { tipo: { es: "Recepción", en: "Reception" }, icono: "glass", nombre: "Centro de Convenciones Copantl", dir: "Bulevar del Sur, Res. Los Arcos, San Pedro Sula", hora: "6:00 p. m.", mapa: "https://www.google.com/maps/search/?api=1&query=Centro+de+Convenciones+Copantl+San+Pedro+Sula" }
   ],
   itinerario: [
-    { icono: "ring", hora: "4:00", t: { es: "Ceremonia", en: "Ceremony" }, d: { es: "Iglesia Fundación Mhotivo", en: "Iglesia Fundación Mhotivo" } },
-    { icono: "glass", hora: "6:00", t: { es: "Cóctel de bienvenida", en: "Welcome cocktail" }, d: { es: "Club Hondureño Árabe", en: "Club Hondureño Árabe" } },
+    { icono: "ring", hora: "4:00", t: { es: "Ceremonia", en: "Ceremony" }, d: { es: "Catedral San Pedro Apóstol", en: "St. Peter the Apostle Cathedral" } },
+    { icono: "glass", hora: "6:00", t: { es: "Cóctel de bienvenida", en: "Welcome cocktail" }, d: { es: "Centro de Convenciones Copantl", en: "Copantl Convention Center" } },
     { icono: "plate", hora: "7:30", t: { es: "Cena", en: "Dinner" }, d: { es: "Menú de tres tiempos", en: "Three-course menu" } },
     { icono: "music", hora: "9:00", t: { es: "Primer baile y fiesta", en: "First dance & party" }, d: { es: "¡A bailar!", en: "Let's dance!" } },
     { icono: "cake", hora: "11:30", t: { es: "Pastel y brindis", en: "Cake & toast" }, d: { es: "Con todos ustedes", en: "With all of you" } },
@@ -44,7 +44,7 @@ const CONFIG = {
   hospedaje: {
     nota: { es: "Para nuestros invitados que vienen de fuera, recomendamos:", en: "For our out-of-town guests, we recommend:" },
     hoteles: [
-      { nombre: "Hotel Los Pinos", dist: { es: "A 5 minutos del salón", en: "5 minutes from the venue" }, codigo: "BODAIYG2027", nota: { es: "Tarifa preferencial reservando antes del 17 de marzo", en: "Special rate if booked by March 17" }, reservar: "https://www.example.com", mapa: "https://www.google.com/maps/search/?api=1&query=hotel+cerca+Club+Hondure%C3%B1o+%C3%81rabe+San+Pedro+Sula" },
+      { nombre: "Hotel Los Pinos", dist: { es: "A 5 minutos del salón", en: "5 minutes from the venue" }, codigo: "BODASYD2027", nota: { es: "Tarifa preferencial reservando antes del 17 de marzo", en: "Special rate if booked by March 17" }, reservar: "https://www.example.com", mapa: "https://www.google.com/maps/search/?api=1&query=hotel+cerca+Copantl+San+Pedro+Sula" },
       { nombre: "Hotel Colonial", dist: { es: "A 10 minutos del salón", en: "10 minutes from the venue" }, codigo: "", nota: "", reservar: "https://www.example.com", mapa: "https://www.google.com/maps/search/?api=1&query=hotel+San+Pedro+Sula" }
     ]
   },
@@ -52,7 +52,7 @@ const CONFIG = {
     nota: { es: "Tu presencia es nuestro mejor regalo. Si deseas tener un detalle con nosotros:", en: "Your presence is our greatest gift. If you'd like to give us something:" },
     sobres: { es: "El día de la boda habrá una caja en la recepción para que dejes tu sobre.", en: "On the wedding day there will be a box at the reception for envelopes." },
     enlaces: [ { nombre: { es: "Ver lista de regalos", en: "View gift registry" }, url: "https://www.example.com" } ],
-    banco: { banco: "Banco de ejemplo", titular: "Isabel", cuenta: "000-000000-0" }
+    banco: { banco: "Banco de ejemplo", titular: "Sofía Andrade", cuenta: "000-000000-0" }
   },
   // Fotos por momento (archivos publicados junto a la invitación). Deja "" para ocultar esa foto.
   fotos: {
@@ -69,7 +69,7 @@ const CONFIG = {
   },
   whatsapp: "50499999999",                     // recibe confirmaciones y sugerencias de canciones (código de país, sin +)
   confirmarAntes: { es: "17 de marzo de 2027", en: "March 17, 2027" },
-  hashtag: "#IsabelYGerardo2027",
+  hashtag: "#SofiaYDaniel2027",
   grupoFotos: "https://chat.whatsapp.com/",    // enlace de invitación al grupo o álbum de fotos
   invitados: {                                 // enlace personalizado: …#familia-lopez
     "familia-lopez": { nombre: "Familia López Martínez", pases: 4, mesa: 7 },

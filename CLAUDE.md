@@ -2,6 +2,8 @@
 
 Copia independiente creada a partir de `Invitacion Bodas` (repo robredo95/invitacion-isabel-gerardo). Tiene su propio repositorio de GitHub; los cambios aquí no afectan la original.
 
+**Es una demo para mostrar a clientes:** pareja ficticia *Sofía & Daniel*, lugares reales de San Pedro Sula (Catedral San Pedro Apóstol y Centro de Convenciones Copantl) y fotos gratuitas de Pexels (ver `CREDITOS-FOTOS.md`). No contiene fotos ni datos de los novios reales; no copiar aquí archivos de `Invitacion Bodas`.
+
 ## Carpeta base del proyecto
 
 `C:\Users\dev1\Claude\Projects\Invitacion Demo`
